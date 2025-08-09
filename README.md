@@ -5,6 +5,9 @@
 ## 📊 Project Overview
 This project presents a comprehensive analysis of Airbnb listing data through an interactive Tableau dashboard. The analysis explores various aspects of the short-term rental market, including pricing trends, location insights, property types, and booking patterns.
 
+## 🔗 Live Dashboard
+**[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/joseph.nebu/viz/AirBnBFullProjject/Dashboard1?publish=yes)**
+
 ## 🎯 Key Objectives
 - Analyze pricing patterns across different locations and property types
 - Identify trends in Airbnb listings and availability
@@ -80,9 +83,17 @@ This analysis provides valuable insights for:
 - **Data Analysis**: Statistical analysis and pattern recognition
 - **Storytelling with Data**: Presenting complex information clearly
 
+## 📱 How to Use
+1. Click on the dashboard link above
+2. Use interactive filters to explore specific segments
+3. Hover over visualizations for detailed information
+4. Navigate between different dashboard tabs for comprehensive analysis
 
-
-
+## 🔄 Future Enhancements
+- Integration with real-time data feeds
+- Predictive modeling for price optimization
+- Additional market comparison features
+- Mobile-responsive design improvements
 
 ---
 
